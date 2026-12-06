@@ -1,0 +1,301 @@
+Order_ID,Order_Date,Customer_ID,Product,Category,Quantity,Unit_Price,Revenue,Region,Payment_Method,Order_Status
+ORD0005,2026-09-01,CUST036,Headphones,Electronics,4,1799,7196,Bengaluru,Credit Card,Delivered
+ORD0039,2026-09-01,CUST037,Water Bottle,Lifestyle,3,399,1197,Mumbai,Cash on Delivery,Shipped
+ORD0136,2026-09-01,CUST007,Desk Lamp,Home Office,4,899,3596,Bengaluru,Cash on Delivery,Shipped
+ORD0209,2026-09-01,CUST018,USB-C Hub,Electronics,3,1499,4497,Hyderabad,Debit Card,Delivered
+ORD0047,2026-09-02,CUST069,Backpack,Lifestyle,1,1299,1299,Bengaluru,Cash on Delivery,Delivered
+ORD0055,2026-09-02,CUST070,Keyboard,Accessories,1,999,999,Chennai,Debit Card,Delivered
+ORD0184,2026-09-02,CUST042,Pen Set,Stationery,2,180,0,Chennai,Credit Card,Cancelled
+ORD0108,2026-09-03,CUST052,Keyboard,Accessories,3,999,2997,Bengaluru,Debit Card,Delivered
+ORD0131,2026-09-03,CUST061,Notebook,Stationery,1,120,120,Delhi,Net Banking,Delivered
+ORD0214,2026-09-03,CUST059,Pen Set,Stationery,2,180,0,Hyderabad,UPI,Cancelled
+ORD0064,2026-09-04,CUST075,Keyboard,Accessories,3,999,2997,Hyderabad,UPI,Delivered
+ORD0075,2026-09-04,CUST079,Wireless Mouse,Accessories,2,599,1198,Chennai,Net Banking,Shipped
+ORD0097,2026-09-04,CUST092,Notebook,Stationery,4,120,480,Bengaluru,UPI,Shipped
+ORD0139,2026-09-04,CUST040,Monitor Stand,Home Office,2,1099,2198,Delhi,UPI,Delivered
+ORD0155,2026-09-04,CUST038,Wireless Mouse,Accessories,3,599,1797,Hyderabad,Debit Card,Delivered
+ORD0278,2026-09-04,CUST071,Pen Set,Stationery,3,180,540,Bengaluru,Cash on Delivery,Shipped
+ORD0061,2026-09-05,CUST059,Backpack,Lifestyle,2,1299,2598,Hyderabad,Debit Card,Delivered
+ORD0153,2026-09-05,CUST081,Monitor Stand,Home Office,1,1099,1099,Hyderabad,Credit Card,Delivered
+ORD0067,2026-09-06,CUST069,Water Bottle,Lifestyle,1,399,0,Bengaluru,Debit Card,Cancelled
+ORD0259,2026-09-06,CUST051,Pen Set,Stationery,3,180,0,Delhi,Net Banking,Cancelled
+ORD0093,2026-09-07,CUST084,Pen Set,Stationery,2,180,360,Chennai,UPI,Delivered
+ORD0197,2026-09-07,CUST014,Notebook,Stationery,3,120,360,Delhi,Cash on Delivery,Delivered
+ORD0298,2026-09-07,CUST077,Wireless Mouse,Accessories,3,599,1797,Mumbai,Debit Card,Shipped
+ORD0085,2026-09-08,CUST075,USB-C Hub,Electronics,4,1499,5996,Chennai,Cash on Delivery,Shipped
+ORD0127,2026-09-08,CUST073,Headphones,Electronics,3,1799,0,Hyderabad,Net Banking,Cancelled
+ORD0188,2026-09-08,CUST088,Backpack,Lifestyle,4,1299,5196,Chennai,Net Banking,Shipped
+ORD0030,2026-09-09,CUST066,Wireless Mouse,Accessories,3,599,1797,Bengaluru,Debit Card,Delivered
+ORD0043,2026-09-09,CUST052,Monitor Stand,Home Office,1,1099,1099,Chennai,Cash on Delivery,Delivered
+ORD0063,2026-09-09,CUST052,Notebook,Stationery,3,120,0,Delhi,Debit Card,Cancelled
+ORD0084,2026-09-09,CUST070,Water Bottle,Lifestyle,4,399,1596,Mumbai,Net Banking,Delivered
+ORD0251,2026-09-09,CUST069,Keyboard,Accessories,4,999,0,Chennai,Cash on Delivery,Cancelled
+ORD0258,2026-09-09,CUST026,Backpack,Lifestyle,1,1299,1299,Chennai,Credit Card,Delivered
+ORD0125,2026-09-10,CUST085,USB-C Hub,Electronics,3,1499,0,Bengaluru,Net Banking,Cancelled
+ORD0160,2026-09-10,CUST039,Backpack,Lifestyle,3,1299,0,Mumbai,Debit Card,Cancelled
+ORD0217,2026-09-10,CUST066,Desk Lamp,Home Office,1,899,0,Bengaluru,Debit Card,Cancelled
+ORD0223,2026-09-10,CUST005,Notebook,Stationery,4,120,480,Chennai,Debit Card,Shipped
+ORD0267,2026-09-10,CUST087,Water Bottle,Lifestyle,3,399,0,Bengaluru,UPI,Cancelled
+ORD0008,2026-09-11,CUST047,Desk Lamp,Home Office,3,899,0,Delhi,Credit Card,Cancelled
+ORD0090,2026-09-11,CUST024,Water Bottle,Lifestyle,2,399,798,Chennai,Debit Card,Shipped
+ORD0119,2026-09-11,CUST054,USB-C Hub,Electronics,1,1499,0,Delhi,Cash on Delivery,Cancelled
+ORD0216,2026-09-11,CUST029,Water Bottle,Lifestyle,3,399,1197,Hyderabad,Credit Card,Delivered
+ORD0227,2026-09-11,CUST032,Desk Lamp,Home Office,2,899,1798,Mumbai,Net Banking,Delivered
+ORD0246,2026-09-11,CUST041,Pen Set,Stationery,2,180,360,Chennai,Debit Card,Delivered
+ORD0263,2026-09-11,CUST078,Water Bottle,Lifestyle,1,399,399,Bengaluru,Cash on Delivery,Shipped
+ORD0284,2026-09-11,CUST036,Notebook,Stationery,2,120,0,Bengaluru,Debit Card,Cancelled
+ORD0003,2026-09-12,CUST078,USB-C Hub,Electronics,2,1499,0,Chennai,Cash on Delivery,Cancelled
+ORD0053,2026-09-12,CUST001,Water Bottle,Lifestyle,3,399,1197,Hyderabad,Credit Card,Delivered
+ORD0135,2026-09-12,CUST015,Pen Set,Stationery,3,180,540,Mumbai,Cash on Delivery,Delivered
+ORD0154,2026-09-12,CUST057,Water Bottle,Lifestyle,1,399,399,Bengaluru,Debit Card,Delivered
+ORD0279,2026-09-12,CUST092,Keyboard,Accessories,3,999,2997,Mumbai,Cash on Delivery,Shipped
+ORD0297,2026-09-12,CUST028,Water Bottle,Lifestyle,4,399,1596,Delhi,Debit Card,Delivered
+ORD0010,2026-09-13,CUST082,Water Bottle,Lifestyle,3,399,1197,Hyderabad,Credit Card,Shipped
+ORD0037,2026-09-13,CUST031,Wireless Mouse,Accessories,1,599,599,Bengaluru,Net Banking,Delivered
+ORD0175,2026-09-13,CUST059,USB-C Hub,Electronics,2,1499,2998,Hyderabad,Cash on Delivery,Shipped
+ORD0002,2026-09-14,CUST055,Desk Lamp,Home Office,1,899,0,Chennai,UPI,Cancelled
+ORD0022,2026-09-14,CUST048,Notebook,Stationery,2,120,240,Bengaluru,Cash on Delivery,Delivered
+ORD0051,2026-09-14,CUST037,Desk Lamp,Home Office,2,899,1798,Delhi,Credit Card,Delivered
+ORD0065,2026-09-14,CUST094,Monitor Stand,Home Office,4,1099,4396,Hyderabad,Net Banking,Delivered
+ORD0116,2026-09-14,CUST062,Wireless Mouse,Accessories,3,599,1797,Mumbai,Debit Card,Shipped
+ORD0293,2026-09-14,CUST016,Pen Set,Stationery,2,180,360,Hyderabad,Net Banking,Shipped
+ORD0018,2026-09-15,CUST077,Headphones,Electronics,2,1799,3598,Chennai,Net Banking,Shipped
+ORD0126,2026-09-15,CUST035,Desk Lamp,Home Office,2,899,1798,Bengaluru,UPI,Delivered
+ORD0169,2026-09-15,CUST029,Backpack,Lifestyle,1,1299,1299,Mumbai,Cash on Delivery,Delivered
+ORD0174,2026-09-15,CUST039,Headphones,Electronics,1,1799,1799,Mumbai,UPI,Delivered
+ORD0207,2026-09-15,CUST037,Pen Set,Stationery,4,180,720,Delhi,Net Banking,Delivered
+ORD0272,2026-09-15,CUST067,Wireless Mouse,Accessories,2,599,1198,Mumbai,Cash on Delivery,Shipped
+ORD0112,2026-09-16,CUST028,Desk Lamp,Home Office,2,899,1798,Mumbai,Debit Card,Delivered
+ORD0128,2026-09-16,CUST035,Backpack,Lifestyle,3,1299,3897,Delhi,Cash on Delivery,Shipped
+ORD0243,2026-09-16,CUST035,Notebook,Stationery,1,120,120,Mumbai,Cash on Delivery,Delivered
+ORD0250,2026-09-16,CUST082,Wireless Mouse,Accessories,2,599,1198,Delhi,Net Banking,Shipped
+ORD0273,2026-09-16,CUST028,Notebook,Stationery,3,120,360,Delhi,Debit Card,Shipped
+ORD0070,2026-09-17,CUST087,USB-C Hub,Electronics,4,1499,5996,Bengaluru,Cash on Delivery,Shipped
+ORD0190,2026-09-17,CUST077,Notebook,Stationery,3,120,360,Delhi,Debit Card,Shipped
+ORD0282,2026-09-17,CUST067,Water Bottle,Lifestyle,1,399,399,Bengaluru,Debit Card,Delivered
+ORD0083,2026-09-18,CUST089,Headphones,Electronics,2,1799,3598,Bengaluru,Credit Card,Shipped
+ORD0271,2026-09-18,CUST041,Desk Lamp,Home Office,3,899,2697,Hyderabad,Credit Card,Shipped
+ORD0077,2026-09-19,CUST029,Wireless Mouse,Accessories,1,599,599,Bengaluru,Cash on Delivery,Shipped
+ORD0183,2026-09-19,CUST015,Headphones,Electronics,3,1799,5397,Chennai,Credit Card,Delivered
+ORD0202,2026-09-19,CUST019,Monitor Stand,Home Office,4,1099,4396,Chennai,UPI,Delivered
+ORD0244,2026-09-19,CUST058,Water Bottle,Lifestyle,1,399,399,Hyderabad,UPI,Delivered
+ORD0247,2026-09-19,CUST061,Headphones,Electronics,1,1799,1799,Bengaluru,Net Banking,Delivered
+ORD0268,2026-09-19,CUST017,Monitor Stand,Home Office,4,1099,4396,Chennai,Credit Card,Delivered
+ORD0205,2026-09-20,CUST035,Headphones,Electronics,1,1799,1799,Mumbai,Net Banking,Delivered
+ORD0249,2026-09-20,CUST037,Desk Lamp,Home Office,4,899,3596,Bengaluru,Debit Card,Delivered
+ORD0270,2026-09-20,CUST057,Backpack,Lifestyle,3,1299,3897,Chennai,Cash on Delivery,Delivered
+ORD0021,2026-09-21,CUST065,Backpack,Lifestyle,1,1299,1299,Bengaluru,Cash on Delivery,Delivered
+ORD0049,2026-09-21,CUST084,Backpack,Lifestyle,3,1299,0,Delhi,UPI,Cancelled
+ORD0296,2026-09-21,CUST040,Backpack,Lifestyle,4,1299,5196,Mumbai,UPI,Shipped
+ORD0026,2026-09-22,CUST070,Notebook,Stationery,4,120,480,Bengaluru,Debit Card,Delivered
+ORD0096,2026-09-22,CUST040,Monitor Stand,Home Office,1,1099,1099,Chennai,Cash on Delivery,Delivered
+ORD0157,2026-09-22,CUST049,Headphones,Electronics,1,1799,0,Delhi,Credit Card,Cancelled
+ORD0283,2026-09-22,CUST045,Headphones,Electronics,3,1799,5397,Delhi,Debit Card,Delivered
+ORD0059,2026-09-23,CUST095,Water Bottle,Lifestyle,1,399,399,Hyderabad,Net Banking,Delivered
+ORD0219,2026-09-23,CUST023,Monitor Stand,Home Office,2,1099,2198,Mumbai,Net Banking,Delivered
+ORD0275,2026-09-23,CUST086,Backpack,Lifestyle,1,1299,1299,Hyderabad,UPI,Delivered
+ORD0036,2026-09-24,CUST010,Notebook,Stationery,4,120,480,Mumbai,Cash on Delivery,Delivered
+ORD0105,2026-09-24,CUST034,Backpack,Lifestyle,2,1299,2598,Hyderabad,Debit Card,Delivered
+ORD0117,2026-09-24,CUST015,Wireless Mouse,Accessories,3,599,1797,Chennai,Net Banking,Shipped
+ORD0201,2026-09-24,CUST045,Notebook,Stationery,3,120,360,Chennai,Credit Card,Delivered
+ORD0143,2026-09-25,CUST036,Monitor Stand,Home Office,2,1099,2198,Mumbai,Debit Card,Delivered
+ORD0004,2026-09-26,CUST058,Desk Lamp,Home Office,4,899,3596,Delhi,Debit Card,Delivered
+ORD0072,2026-09-27,CUST057,Water Bottle,Lifestyle,3,399,1197,Mumbai,Credit Card,Shipped
+ORD0015,2026-09-28,CUST019,Backpack,Lifestyle,4,1299,5196,Hyderabad,Credit Card,Shipped
+ORD0182,2026-09-28,CUST077,USB-C Hub,Electronics,3,1499,4497,Chennai,Debit Card,Delivered
+ORD0192,2026-09-28,CUST053,Water Bottle,Lifestyle,4,399,1596,Hyderabad,Net Banking,Delivered
+ORD0198,2026-09-28,CUST014,Headphones,Electronics,4,1799,7196,Hyderabad,Cash on Delivery,Delivered
+ORD0028,2026-09-29,CUST076,Keyboard,Accessories,3,999,2997,Delhi,Credit Card,Delivered
+ORD0235,2026-09-29,CUST038,Headphones,Electronics,2,1799,3598,Chennai,Cash on Delivery,Delivered
+ORD0062,2026-09-30,CUST052,USB-C Hub,Electronics,1,1499,1499,Hyderabad,Debit Card,Delivered
+ORD0016,2026-10-02,CUST055,Desk Lamp,Home Office,3,899,0,Delhi,Net Banking,Cancelled
+ORD0035,2026-10-02,CUST058,USB-C Hub,Electronics,2,1499,0,Bengaluru,Net Banking,Cancelled
+ORD0044,2026-10-02,CUST011,Monitor Stand,Home Office,1,1099,0,Mumbai,Cash on Delivery,Cancelled
+ORD0094,2026-10-02,CUST020,USB-C Hub,Electronics,1,1499,0,Bengaluru,Credit Card,Cancelled
+ORD0181,2026-10-02,CUST071,Headphones,Electronics,2,1799,3598,Bengaluru,Cash on Delivery,Delivered
+ORD0294,2026-10-02,CUST038,Headphones,Electronics,1,1799,1799,Mumbai,Cash on Delivery,Delivered
+ORD0159,2026-10-03,CUST087,Wireless Mouse,Accessories,4,599,2396,Delhi,Credit Card,Delivered
+ORD0242,2026-10-03,CUST071,Wireless Mouse,Accessories,4,599,2396,Chennai,Cash on Delivery,Delivered
+ORD0260,2026-10-03,CUST046,Wireless Mouse,Accessories,2,599,1198,Chennai,Debit Card,Delivered
+ORD0046,2026-10-04,CUST059,Water Bottle,Lifestyle,2,399,798,Hyderabad,UPI,Delivered
+ORD0048,2026-10-04,CUST032,Headphones,Electronics,3,1799,5397,Hyderabad,Debit Card,Delivered
+ORD0185,2026-10-04,CUST068,Wireless Mouse,Accessories,2,599,1198,Chennai,UPI,Shipped
+ORD0261,2026-10-05,CUST052,Keyboard,Accessories,3,999,2997,Mumbai,Net Banking,Shipped
+ORD0092,2026-10-06,CUST061,Water Bottle,Lifestyle,3,399,1197,Chennai,Cash on Delivery,Delivered
+ORD0115,2026-10-06,CUST038,Wireless Mouse,Accessories,1,599,0,Bengaluru,Net Banking,Cancelled
+ORD0132,2026-10-06,CUST012,Headphones,Electronics,4,1799,7196,Mumbai,Debit Card,Shipped
+ORD0082,2026-10-07,CUST041,USB-C Hub,Electronics,3,1499,4497,Delhi,UPI,Delivered
+ORD0224,2026-10-07,CUST077,Keyboard,Accessories,1,999,0,Delhi,Net Banking,Cancelled
+ORD0264,2026-10-08,CUST042,Pen Set,Stationery,1,180,180,Hyderabad,Debit Card,Delivered
+ORD0290,2026-10-09,CUST021,Backpack,Lifestyle,1,1299,1299,Mumbai,Net Banking,Delivered
+ORD0024,2026-10-10,CUST073,USB-C Hub,Electronics,1,1499,1499,Chennai,UPI,Delivered
+ORD0111,2026-10-10,CUST093,Notebook,Stationery,2,120,240,Bengaluru,Debit Card,Delivered
+ORD0014,2026-10-11,CUST028,Water Bottle,Lifestyle,3,399,1197,Delhi,Debit Card,Delivered
+ORD0292,2026-10-11,CUST048,Pen Set,Stationery,4,180,720,Delhi,Cash on Delivery,Delivered
+ORD0103,2026-10-12,CUST058,USB-C Hub,Electronics,1,1499,1499,Bengaluru,Net Banking,Delivered
+ORD0210,2026-10-12,CUST056,Keyboard,Accessories,1,999,999,Bengaluru,Credit Card,Shipped
+ORD0074,2026-10-13,CUST029,Keyboard,Accessories,2,999,1998,Bengaluru,Credit Card,Delivered
+ORD0146,2026-10-13,CUST042,Desk Lamp,Home Office,4,899,3596,Bengaluru,Credit Card,Shipped
+ORD0152,2026-10-13,CUST081,Desk Lamp,Home Office,4,899,3596,Mumbai,Cash on Delivery,Delivered
+ORD0231,2026-10-13,CUST040,Keyboard,Accessories,2,999,1998,Mumbai,Credit Card,Delivered
+ORD0006,2026-10-14,CUST013,Keyboard,Accessories,1,999,999,Hyderabad,Debit Card,Shipped
+ORD0052,2026-10-14,CUST063,USB-C Hub,Electronics,3,1499,0,Hyderabad,UPI,Cancelled
+ORD0257,2026-10-14,CUST081,Headphones,Electronics,4,1799,7196,Bengaluru,Credit Card,Shipped
+ORD0262,2026-10-14,CUST048,Headphones,Electronics,4,1799,7196,Delhi,Debit Card,Shipped
+ORD0218,2026-10-15,CUST019,Headphones,Electronics,2,1799,3598,Hyderabad,Credit Card,Delivered
+ORD0058,2026-10-16,CUST020,Desk Lamp,Home Office,4,899,0,Bengaluru,Credit Card,Cancelled
+ORD0253,2026-10-16,CUST086,USB-C Hub,Electronics,4,1499,5996,Chennai,Cash on Delivery,Delivered
+ORD0017,2026-10-17,CUST064,USB-C Hub,Electronics,2,1499,0,Chennai,UPI,Cancelled
+ORD0057,2026-10-17,CUST088,Wireless Mouse,Accessories,3,599,1797,Bengaluru,UPI,Delivered
+ORD0101,2026-10-17,CUST023,Backpack,Lifestyle,2,1299,2598,Delhi,Debit Card,Shipped
+ORD0114,2026-10-17,CUST091,Headphones,Electronics,3,1799,5397,Delhi,Credit Card,Delivered
+ORD0137,2026-10-17,CUST007,Monitor Stand,Home Office,4,1099,4396,Bengaluru,Debit Card,Shipped
+ORD0170,2026-10-17,CUST034,Keyboard,Accessories,4,999,3996,Delhi,UPI,Delivered
+ORD0234,2026-10-17,CUST044,Notebook,Stationery,2,120,240,Mumbai,Credit Card,Delivered
+ORD0254,2026-10-17,CUST061,Keyboard,Accessories,1,999,999,Chennai,Net Banking,Shipped
+ORD0011,2026-10-18,CUST090,Pen Set,Stationery,2,180,360,Chennai,Cash on Delivery,Delivered
+ORD0194,2026-10-18,CUST012,Headphones,Electronics,4,1799,7196,Chennai,UPI,Delivered
+ORD0199,2026-10-18,CUST029,Keyboard,Accessories,3,999,0,Mumbai,Cash on Delivery,Cancelled
+ORD0204,2026-10-18,CUST077,Notebook,Stationery,3,120,0,Chennai,UPI,Cancelled
+ORD0255,2026-10-18,CUST009,Notebook,Stationery,1,120,120,Hyderabad,Credit Card,Delivered
+ORD0019,2026-10-19,CUST033,Monitor Stand,Home Office,4,1099,0,Delhi,UPI,Cancelled
+ORD0086,2026-10-19,CUST039,Backpack,Lifestyle,1,1299,1299,Mumbai,Net Banking,Delivered
+ORD0091,2026-10-19,CUST042,Pen Set,Stationery,2,180,360,Hyderabad,Net Banking,Shipped
+ORD0162,2026-10-19,CUST038,Monitor Stand,Home Office,3,1099,0,Hyderabad,UPI,Cancelled
+ORD0211,2026-10-19,CUST072,Desk Lamp,Home Office,2,899,0,Hyderabad,UPI,Cancelled
+ORD0237,2026-10-19,CUST089,Headphones,Electronics,2,1799,3598,Delhi,Credit Card,Delivered
+ORD0241,2026-10-19,CUST026,Desk Lamp,Home Office,4,899,3596,Delhi,Credit Card,Delivered
+ORD0212,2026-10-21,CUST059,Wireless Mouse,Accessories,4,599,2396,Chennai,Debit Card,Delivered
+ORD0027,2026-10-22,CUST058,Pen Set,Stationery,4,180,0,Chennai,Credit Card,Cancelled
+ORD0193,2026-10-22,CUST055,Water Bottle,Lifestyle,1,399,399,Hyderabad,Debit Card,Delivered
+ORD0300,2026-10-22,CUST007,Pen Set,Stationery,1,180,180,Delhi,Cash on Delivery,Shipped
+ORD0107,2026-10-23,CUST083,Backpack,Lifestyle,2,1299,2598,Mumbai,Net Banking,Shipped
+ORD0133,2026-10-23,CUST021,Pen Set,Stationery,3,180,540,Hyderabad,Net Banking,Delivered
+ORD0229,2026-10-23,CUST009,Pen Set,Stationery,1,180,180,Hyderabad,UPI,Delivered
+ORD0280,2026-10-23,CUST041,Water Bottle,Lifestyle,1,399,399,Chennai,Net Banking,Delivered
+ORD0076,2026-10-24,CUST064,Monitor Stand,Home Office,2,1099,2198,Mumbai,Credit Card,Shipped
+ORD0167,2026-10-24,CUST070,Headphones,Electronics,2,1799,3598,Hyderabad,Cash on Delivery,Delivered
+ORD0176,2026-10-24,CUST084,Monitor Stand,Home Office,2,1099,2198,Chennai,Net Banking,Shipped
+ORD0245,2026-10-24,CUST048,Wireless Mouse,Accessories,4,599,0,Bengaluru,Net Banking,Cancelled
+ORD0295,2026-10-24,CUST074,USB-C Hub,Electronics,2,1499,2998,Hyderabad,Credit Card,Delivered
+ORD0110,2026-10-25,CUST090,Desk Lamp,Home Office,3,899,2697,Mumbai,Debit Card,Delivered
+ORD0121,2026-10-25,CUST095,Notebook,Stationery,1,120,0,Chennai,Credit Card,Cancelled
+ORD0068,2026-10-26,CUST041,Keyboard,Accessories,3,999,0,Chennai,Debit Card,Cancelled
+ORD0156,2026-10-26,CUST053,Headphones,Electronics,2,1799,0,Delhi,Credit Card,Cancelled
+ORD0195,2026-10-26,CUST072,Keyboard,Accessories,3,999,2997,Chennai,Cash on Delivery,Delivered
+ORD0215,2026-10-26,CUST076,Keyboard,Accessories,2,999,1998,Mumbai,Cash on Delivery,Shipped
+ORD0166,2026-10-27,CUST012,Wireless Mouse,Accessories,3,599,1797,Hyderabad,Debit Card,Delivered
+ORD0178,2026-10-27,CUST013,Backpack,Lifestyle,2,1299,2598,Hyderabad,Cash on Delivery,Delivered
+ORD0189,2026-10-27,CUST078,Keyboard,Accessories,1,999,999,Bengaluru,UPI,Delivered
+ORD0238,2026-10-27,CUST087,Wireless Mouse,Accessories,4,599,2396,Bengaluru,Net Banking,Delivered
+ORD0248,2026-10-28,CUST003,Monitor Stand,Home Office,1,1099,1099,Hyderabad,Credit Card,Delivered
+ORD0265,2026-10-28,CUST089,Monitor Stand,Home Office,4,1099,4396,Mumbai,Debit Card,Delivered
+ORD0266,2026-10-28,CUST056,Wireless Mouse,Accessories,3,599,0,Hyderabad,UPI,Cancelled
+ORD0150,2026-10-29,CUST084,Wireless Mouse,Accessories,2,599,1198,Bengaluru,UPI,Shipped
+ORD0161,2026-10-29,CUST062,Notebook,Stationery,2,120,240,Chennai,Credit Card,Shipped
+ORD0171,2026-10-29,CUST049,Pen Set,Stationery,3,180,0,Hyderabad,UPI,Cancelled
+ORD0180,2026-10-29,CUST003,Keyboard,Accessories,2,999,0,Chennai,Debit Card,Cancelled
+ORD0191,2026-10-29,CUST090,Desk Lamp,Home Office,4,899,3596,Chennai,Cash on Delivery,Delivered
+ORD0078,2026-10-30,CUST059,Wireless Mouse,Accessories,2,599,1198,Bengaluru,Net Banking,Delivered
+ORD0089,2026-10-30,CUST076,Headphones,Electronics,1,1799,1799,Delhi,UPI,Shipped
+ORD0225,2026-10-30,CUST074,Monitor Stand,Home Office,1,1099,1099,Bengaluru,Debit Card,Shipped
+ORD0281,2026-10-30,CUST071,Desk Lamp,Home Office,3,899,2697,Delhi,Credit Card,Delivered
+ORD0032,2026-10-31,CUST025,USB-C Hub,Electronics,4,1499,5996,Chennai,UPI,Shipped
+ORD0095,2026-10-31,CUST090,Keyboard,Accessories,2,999,1998,Hyderabad,Debit Card,Shipped
+ORD0124,2026-10-31,CUST037,Notebook,Stationery,1,120,120,Hyderabad,Net Banking,Delivered
+ORD0151,2026-10-31,CUST089,Notebook,Stationery,3,120,0,Mumbai,UPI,Cancelled
+ORD0186,2026-10-31,CUST076,Backpack,Lifestyle,3,1299,0,Chennai,Net Banking,Cancelled
+ORD0240,2026-10-31,CUST057,USB-C Hub,Electronics,3,1499,0,Mumbai,Debit Card,Cancelled
+ORD0042,2026-11-01,CUST066,Desk Lamp,Home Office,2,899,1798,Chennai,Credit Card,Delivered
+ORD0142,2026-11-01,CUST071,Backpack,Lifestyle,2,1299,2598,Bengaluru,Net Banking,Shipped
+ORD0291,2026-11-01,CUST078,Backpack,Lifestyle,2,1299,2598,Bengaluru,Debit Card,Delivered
+ORD0025,2026-11-02,CUST085,Keyboard,Accessories,2,999,1998,Mumbai,Cash on Delivery,Delivered
+ORD0038,2026-11-02,CUST008,Backpack,Lifestyle,2,1299,2598,Bengaluru,Net Banking,Shipped
+ORD0088,2026-11-02,CUST086,Wireless Mouse,Accessories,4,599,2396,Mumbai,Credit Card,Delivered
+ORD0118,2026-11-02,CUST020,Keyboard,Accessories,1,999,999,Delhi,Debit Card,Delivered
+ORD0206,2026-11-02,CUST035,Monitor Stand,Home Office,4,1099,4396,Bengaluru,Cash on Delivery,Shipped
+ORD0129,2026-11-03,CUST006,Backpack,Lifestyle,1,1299,0,Mumbai,Debit Card,Cancelled
+ORD0158,2026-11-03,CUST060,Monitor Stand,Home Office,2,1099,2198,Hyderabad,Net Banking,Delivered
+ORD0164,2026-11-03,CUST046,Notebook,Stationery,2,120,0,Bengaluru,Credit Card,Cancelled
+ORD0069,2026-11-04,CUST052,Notebook,Stationery,4,120,480,Hyderabad,Cash on Delivery,Delivered
+ORD0100,2026-11-04,CUST063,Pen Set,Stationery,1,180,180,Chennai,Net Banking,Shipped
+ORD0144,2026-11-04,CUST093,Notebook,Stationery,1,120,120,Hyderabad,Cash on Delivery,Delivered
+ORD0149,2026-11-04,CUST057,Monitor Stand,Home Office,3,1099,3297,Chennai,Cash on Delivery,Delivered
+ORD0168,2026-11-04,CUST062,Notebook,Stationery,2,120,240,Hyderabad,Debit Card,Delivered
+ORD0187,2026-11-04,CUST039,USB-C Hub,Electronics,1,1499,0,Mumbai,UPI,Cancelled
+ORD0073,2026-11-05,CUST037,Backpack,Lifestyle,2,1299,2598,Delhi,Cash on Delivery,Delivered
+ORD0277,2026-11-05,CUST018,USB-C Hub,Electronics,1,1499,1499,Bengaluru,Net Banking,Delivered
+ORD0023,2026-11-07,CUST003,Wireless Mouse,Accessories,3,599,1797,Chennai,Debit Card,Shipped
+ORD0203,2026-11-07,CUST059,USB-C Hub,Electronics,4,1499,5996,Hyderabad,Credit Card,Shipped
+ORD0208,2026-11-07,CUST051,Notebook,Stationery,1,120,120,Delhi,UPI,Delivered
+ORD0228,2026-11-07,CUST048,Desk Lamp,Home Office,2,899,1798,Hyderabad,Net Banking,Delivered
+ORD0087,2026-11-08,CUST029,Desk Lamp,Home Office,2,899,1798,Hyderabad,Net Banking,Shipped
+ORD0299,2026-11-08,CUST018,Wireless Mouse,Accessories,1,599,599,Hyderabad,Debit Card,Shipped
+ORD0236,2026-11-09,CUST080,Desk Lamp,Home Office,1,899,899,Bengaluru,Cash on Delivery,Delivered
+ORD0080,2026-11-10,CUST058,Backpack,Lifestyle,2,1299,2598,Hyderabad,Credit Card,Shipped
+ORD0123,2026-11-10,CUST053,Keyboard,Accessories,2,999,1998,Mumbai,Cash on Delivery,Delivered
+ORD0138,2026-11-10,CUST090,Headphones,Electronics,3,1799,5397,Mumbai,UPI,Shipped
+ORD0140,2026-11-10,CUST015,Water Bottle,Lifestyle,1,399,399,Mumbai,UPI,Delivered
+ORD0276,2026-11-10,CUST021,Desk Lamp,Home Office,3,899,2697,Bengaluru,Debit Card,Delivered
+ORD0196,2026-11-11,CUST053,Desk Lamp,Home Office,3,899,2697,Hyderabad,Net Banking,Delivered
+ORD0230,2026-11-11,CUST093,Water Bottle,Lifestyle,3,399,1197,Delhi,Credit Card,Delivered
+ORD0045,2026-11-12,CUST027,Desk Lamp,Home Office,3,899,2697,Hyderabad,Credit Card,Delivered
+ORD0071,2026-11-12,CUST001,Notebook,Stationery,4,120,0,Hyderabad,Debit Card,Cancelled
+ORD0099,2026-11-12,CUST055,Wireless Mouse,Accessories,3,599,0,Hyderabad,UPI,Cancelled
+ORD0104,2026-11-12,CUST004,Monitor Stand,Home Office,4,1099,4396,Mumbai,Debit Card,Delivered
+ORD0220,2026-11-12,CUST083,Monitor Stand,Home Office,4,1099,0,Delhi,Debit Card,Cancelled
+ORD0287,2026-11-12,CUST006,Wireless Mouse,Accessories,1,599,599,Delhi,Debit Card,Delivered
+ORD0147,2026-11-13,CUST006,Water Bottle,Lifestyle,2,399,798,Hyderabad,Net Banking,Shipped
+ORD0213,2026-11-13,CUST038,Water Bottle,Lifestyle,4,399,1596,Chennai,Net Banking,Shipped
+ORD0252,2026-11-13,CUST055,USB-C Hub,Electronics,2,1499,2998,Chennai,Cash on Delivery,Delivered
+ORD0041,2026-11-14,CUST008,Desk Lamp,Home Office,1,899,899,Chennai,Cash on Delivery,Delivered
+ORD0056,2026-11-14,CUST017,Desk Lamp,Home Office,2,899,1798,Chennai,Debit Card,Shipped
+ORD0145,2026-11-14,CUST069,Backpack,Lifestyle,2,1299,2598,Mumbai,Debit Card,Shipped
+ORD0286,2026-11-14,CUST093,Headphones,Electronics,2,1799,0,Delhi,Debit Card,Cancelled
+ORD0029,2026-11-15,CUST091,USB-C Hub,Electronics,1,1499,1499,Chennai,Credit Card,Delivered
+ORD0098,2026-11-15,CUST088,USB-C Hub,Electronics,1,1499,1499,Delhi,UPI,Delivered
+ORD0113,2026-11-15,CUST025,Desk Lamp,Home Office,3,899,2697,Hyderabad,Credit Card,Delivered
+ORD0106,2026-11-16,CUST025,Notebook,Stationery,1,120,0,Chennai,Credit Card,Cancelled
+ORD0232,2026-11-16,CUST049,Keyboard,Accessories,3,999,0,Hyderabad,Credit Card,Cancelled
+ORD0007,2026-11-17,CUST069,Notebook,Stationery,1,120,120,Chennai,Net Banking,Shipped
+ORD0066,2026-11-17,CUST074,Desk Lamp,Home Office,1,899,899,Bengaluru,Debit Card,Shipped
+ORD0130,2026-11-17,CUST030,Notebook,Stationery,1,120,120,Delhi,Cash on Delivery,Delivered
+ORD0226,2026-11-17,CUST058,Backpack,Lifestyle,2,1299,2598,Chennai,Debit Card,Delivered
+ORD0102,2026-11-18,CUST056,Desk Lamp,Home Office,4,899,3596,Delhi,Debit Card,Shipped
+ORD0173,2026-11-18,CUST090,USB-C Hub,Electronics,1,1499,1499,Hyderabad,Net Banking,Shipped
+ORD0177,2026-11-18,CUST089,Water Bottle,Lifestyle,3,399,1197,Hyderabad,Credit Card,Delivered
+ORD0239,2026-11-18,CUST069,Notebook,Stationery,4,120,480,Bengaluru,Debit Card,Delivered
+ORD0285,2026-11-18,CUST083,Desk Lamp,Home Office,1,899,0,Bengaluru,Cash on Delivery,Cancelled
+ORD0120,2026-11-19,CUST057,USB-C Hub,Electronics,4,1499,5996,Hyderabad,Cash on Delivery,Shipped
+ORD0165,2026-11-19,CUST081,Notebook,Stationery,2,120,240,Chennai,Debit Card,Delivered
+ORD0200,2026-11-19,CUST085,Monitor Stand,Home Office,1,1099,0,Hyderabad,UPI,Cancelled
+ORD0122,2026-11-20,CUST021,USB-C Hub,Electronics,3,1499,4497,Bengaluru,Credit Card,Delivered
+ORD0221,2026-11-20,CUST009,Pen Set,Stationery,2,180,360,Mumbai,Net Banking,Shipped
+ORD0222,2026-11-20,CUST008,Notebook,Stationery,3,120,0,Hyderabad,Cash on Delivery,Cancelled
+ORD0289,2026-11-20,CUST062,Desk Lamp,Home Office,3,899,2697,Bengaluru,Net Banking,Delivered
+ORD0001,2026-11-21,CUST032,Keyboard,Accessories,1,999,999,Bengaluru,Credit Card,Delivered
+ORD0012,2026-11-21,CUST060,Headphones,Electronics,2,1799,3598,Mumbai,Debit Card,Delivered
+ORD0013,2026-11-21,CUST008,Desk Lamp,Home Office,2,899,1798,Bengaluru,UPI,Delivered
+ORD0054,2026-11-21,CUST071,Notebook,Stationery,2,120,240,Mumbai,Cash on Delivery,Shipped
+ORD0081,2026-11-21,CUST036,Notebook,Stationery,4,120,480,Mumbai,UPI,Delivered
+ORD0141,2026-11-22,CUST066,Headphones,Electronics,4,1799,7196,Hyderabad,Net Banking,Delivered
+ORD0179,2026-11-22,CUST036,Pen Set,Stationery,1,180,180,Bengaluru,UPI,Shipped
+ORD0269,2026-11-22,CUST073,Pen Set,Stationery,3,180,540,Chennai,Cash on Delivery,Shipped
+ORD0288,2026-11-23,CUST082,USB-C Hub,Electronics,4,1499,0,Chennai,Net Banking,Cancelled
+ORD0033,2026-11-24,CUST053,Water Bottle,Lifestyle,3,399,1197,Mumbai,UPI,Shipped
+ORD0040,2026-11-24,CUST038,Backpack,Lifestyle,2,1299,2598,Bengaluru,UPI,Delivered
+ORD0109,2026-11-24,CUST071,Monitor Stand,Home Office,3,1099,3297,Delhi,Debit Card,Shipped
+ORD0163,2026-11-24,CUST073,Water Bottle,Lifestyle,3,399,1197,Chennai,Cash on Delivery,Delivered
+ORD0256,2026-11-24,CUST006,Keyboard,Accessories,3,999,2997,Hyderabad,Cash on Delivery,Delivered
+ORD0031,2026-11-25,CUST017,Backpack,Lifestyle,2,1299,0,Delhi,Cash on Delivery,Cancelled
+ORD0050,2026-11-25,CUST018,Desk Lamp,Home Office,3,899,2697,Hyderabad,UPI,Delivered
+ORD0060,2026-11-25,CUST090,USB-C Hub,Electronics,3,1499,4497,Chennai,Net Banking,Delivered
+ORD0079,2026-11-25,CUST079,Desk Lamp,Home Office,3,899,2697,Delhi,Net Banking,Shipped
+ORD0233,2026-11-25,CUST066,Desk Lamp,Home Office,1,899,899,Hyderabad,UPI,Shipped
+ORD0034,2026-11-26,CUST094,Keyboard,Accessories,1,999,999,Hyderabad,UPI,Shipped
+ORD0172,2026-11-26,CUST080,USB-C Hub,Electronics,4,1499,5996,Delhi,Debit Card,Delivered
+ORD0020,2026-11-27,CUST015,Keyboard,Accessories,3,999,2997,Hyderabad,Net Banking,Delivered
+ORD0134,2026-11-28,CUST071,Backpack,Lifestyle,3,1299,3897,Chennai,Net Banking,Shipped
+ORD0274,2026-11-28,CUST018,Backpack,Lifestyle,2,1299,2598,Chennai,Net Banking,Delivered
+ORD0009,2026-11-30,CUST038,Keyboard,Accessories,1,999,999,Chennai,Credit Card,Delivered
+ORD0148,2026-11-30,CUST064,Water Bottle,Lifestyle,4,399,1596,Chennai,Credit Card,Delivered
